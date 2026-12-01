@@ -1,57 +1,56 @@
 {
-  "date": "November 23, 2026",
-  "isoDate": "2026-11-23",
-  "title": "Bench and Bell(a)",
+  "date": "December 1, 2026",
+  "isoDate": "2026-12-01",
+  "title": "choulders!",
   "totalSets": "3 Rounds",
-  "notes": "Jack says have a nice workout with your dog",
+  "notes": "HI happy tuesday have fun lifting!",
   "exercises": [
     {
       "name": "Dumbbell bench press",
       "muscleGroup": "Chest",
-      "target": "8-10 Reps",
+      "target": "8 Reps",
       "restSeconds": 90,
-      "dumbbell": true,
-      "mediaUrl": "assets/videos/db-bench-press.mp4",
-      "instructions": "classic basement lift",
-      "description": "1. Sit on the end of a flat bench with a dumbbell on each thigh.\n2. Lie back, bringing the dumbbells to chest level with palms facing forward.\n3. Bring your shoulders back and down, engage your core, and take a breath.\n4. Press the dumbbells straight up until your arms are extended. Exhale at the top.\n5. Slowly lower the dumbbells to the sides of your chest over 3 seconds.\n6. Keep your wrists stacked over your elbows throughout."
+      "instructions": "just found out ohios been taxing me too so now they are refunding me WOOO",
+      "description": "1. Set the safeties in the rack just below chest height and lie back on the bench with your eyes under the bar.\n2. Plant your feet flat on the floor and bring your shoulders back and down into the bench.\n3. Grip the bar slightly wider than shoulder-width and unrack it over your chest.\n4. Take a breath and lower the bar under control to your mid chest, elbows at about 45 degrees.\n5. Press the bar back up until your arms are extended. Exhale as you press.\n6. Re-rack the bar when you're done.",
+      "mediaUrl": "assets/videos/dumbbell-bench-press.mp4"
     },
     {
-      "name": "Incline dumbbell curl",
-      "muscleGroup": "Biceps",
+      "name": "Dumbbell fly",
+      "muscleGroup": "Chest",
       "target": "10-12 Reps",
       "restSeconds": 60,
       "dumbbell": true,
-      "mediaUrl": "assets/videos/seated-incline-dumbbell-curl.mp4",
-      "instructions": "Set the bench to about 45 degrees. Let your arms hang straight down and keep your elbows back.",
-      "description": "1. Set a bench to a 45 degree incline and sit back with a dumbbell in each hand.\n2. Let your arms hang fully extended with palms facing forward.\n3. Take a breath and curl both dumbbells up without moving your elbows forward. Exhale at the top.\n4. Pause briefly and squeeze your biceps.\n5. Slowly lower the dumbbells until your arms are fully extended."
+      "instructions": "if u dont feel it try and go really slow and keep the dumbbells as far away from ur body as possible.",
+      "description": "1. Lie on a flat bench with a dumbbell in each hand and your feet flat on the floor.\n2. Press the dumbbells up over your chest with your palms facing each other and a slight bend in your elbows.\n3. Bring your shoulders back and down into the bench and engage your core.\n4. Take a breath and slowly open your arms out to the sides in a wide arc until you feel a stretch across your chest.\n5. Squeeze your chest to bring the dumbbells back together over your chest. Exhale as you lift.\n6. Keep the bend in your elbows the same throughout.",
+      "mediaUrl": "assets/videos/dumbbell-fly.mp4"
     },
     {
-      "name": "Dumbbell skull crushers",
-      "muscleGroup": "Triceps",
-      "target": "10-12 Reps",
+      "name": "Dumbbell front raises",
+      "muscleGroup": "Shoulders",
+      "target": "12-15 Reps",
       "restSeconds": 60,
       "dumbbell": true,
-      "mediaUrl": "assets/videos/Skullcrusher.mp4",
-      "instructions": "Keep your elbows steady and pointed at the ceiling. Lower slowly and stop if your shoulders start to take over.",
-      "description": "1. Grab a pair of dumbbells and lie on a flat gym bench.\n2. Straighten your arms and position the dumbbells over your chest with your wrists neutral (hands facing one another).\n3. Bring your shoulders back, engage your abs, and plant your feet flat on the floor.\n4. Take a breath and slowly bend your elbows to bring the dumbbells to the sides of your head.\n5. Hold the position momentarily and extend your arms by squeezing your triceps. Exhale near the top."
+      "instructions": "this makes strooooong shoulders",
+      "description": "1. Grab a pair of dumbbells and stand tall.\n2. Position the dumbbells in front of your thighs with your palms facing back.\n3. Bring your shoulders back and inhale.\n4. Raise both dumbbells until they are at shoulder level. Exhale at the top.\n5. Lower the dumbbells to your upper thighs as you breathe in.",
+      "mediaUrl": "assets/videos/dumbbell-front-raise.mp4"
     },
     {
-      "name": "Band pull aparts",
+      "name": "Banded face pulls",
       "muscleGroup": "Shoulders",
-      "target": "15-20 Reps",
+      "target": "15 Reps",
       "restSeconds": 60,
-      "mediaUrl": "assets/videos/band-pull-aparts.mp4",
-      "instructions": "Keep your arms straight and pull from your upper back, not your arms. Don't shrug or flare your ribs.",
-      "description": "1. Stand tall holding a resistance band in front of your chest with both hands, palms facing down and arms straight.\n2. Bring your shoulders back and down, and engage your core.\n3. Take a breath and pull the band apart until your arms are out to your sides in a T. Exhale as you pull.\n4. Squeeze your shoulder blades together briefly at the end.\n5. Slowly return to the start, keeping tension on the band."
+      "instructions": "elbows out to the sides and pull allll the way to ur face",
+      "description": "1. Anchor a resistance band to the rack at about head height and hold an end in each hand.\n2. Step back until the band is tight, with your arms extended and your palms facing each other.\n3. Bring your shoulders back and down and engage your core.\n4. Take a breath and pull the band toward your face, splitting your hands apart and driving your elbows out and back. Exhale as you pull.\n5. Squeeze your rear delts and upper back briefly at the end.\n6. Slowly return to the start, keeping tension on the band.",
+      "mediaUrl": "assets/videos/face-pull.mp4"
     },
     {
-      "name": "Kettlebell Around the World",
-      "muscleGroup": "Shoulders",
-      "target": "30-45 Seconds",
+      "name": "Single arm low cable fly crossover",
+      "muscleGroup": "Chest",
+      "target": "12 Reps each side",
       "restSeconds": 60,
-      "mediaUrl": "assets/videos/kettlebell-around-the-world.mp4",
-      "instructions": "These are a nice full upper body but u kinda just gotta feel the timing out",
-      "description": "1. Stand tall with feet shoulder-width apart, holding a kettlebell by the handle in both hands in front of your hips.\n2. Brace your core and keep your chest tall.\n3. Pass the kettlebell around your waist, handing it from one hand to the other behind your back and again in front.\n4. Keep your elbows close and the kettlebell tight to your body throughout.\n5. Breathe steadily, and switch directions halfway through the time."
+      "instructions": "just do one arm at a time here unless u find double cables",
+      "description": "1. Set a cable pulley to the lowest position and attach a single handle.\n2. Grab the handle with one hand and step forward and slightly away from the stack with a staggered stance.\n3. Keep a slight bend in your elbow and bring your shoulders back and down.\n4. Take a breath and sweep your hand up and across your body to about chin or chest height. Exhale as you lift.\n5. Squeeze your chest briefly at the top.\n6. Slowly lower back to the start with control, then repeat on the other side.",
+      "mediaUrl": "assets/videos/low-cable-fly-crossover.mp4"
     }
   ]
 }
