@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-26T16:25:40.206Z",
+  "lastUpdated": "2026-12-01T23:05:12.012Z",
   "totalSessions": 13,
   "personalRecords": {
     "Dumbbell bicep curls": {
@@ -140,7 +140,7 @@
     },
     "Kettlebell Around the World": {
       "date": "2026-11-23",
-      "weight": 0
+      "weight": 10
     }
   },
   "trends": {
@@ -225,13 +225,7 @@
       "trend": "➡️ same"
     }
   },
-  "weeklyVolume": {
-    "Dumbbell bench press": 60,
-    "Incline dumbbell curl": 36,
-    "Dumbbell skull crushers": 24,
-    "Band pull aparts": 0,
-    "Kettlebell Around the World": 0
-  },
+  "weeklyVolume": {},
   "recentSessions": [
     {
       "date": "2026-11-23",
@@ -293,15 +287,15 @@
           "sets": [
             {
               "set": 1,
-              "weight": ""
+              "weight": "0"
             },
             {
               "set": 2,
-              "weight": ""
+              "weight": "0"
             },
             {
               "set": 3,
-              "weight": ""
+              "weight": "0"
             }
           ]
         },
@@ -310,15 +304,15 @@
           "sets": [
             {
               "set": 1,
-              "weight": ""
+              "weight": "10"
             },
             {
               "set": 2,
-              "weight": ""
+              "weight": "10"
             },
             {
               "set": 3,
-              "weight": ""
+              "weight": "10"
             }
           ]
         }
