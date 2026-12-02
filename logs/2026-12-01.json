@@ -1,0 +1,91 @@
+{
+  "title": "choulders!",
+  "date": "2026-12-01",
+  "exercises": [
+    {
+      "name": "Dumbbell bench press",
+      "sets": [
+        {
+          "set": 1,
+          "weight": "20"
+        },
+        {
+          "set": 2,
+          "weight": "20"
+        },
+        {
+          "set": 3,
+          "weight": "20"
+        }
+      ]
+    },
+    {
+      "name": "Dumbbell fly",
+      "sets": [
+        {
+          "set": 1,
+          "weight": "10"
+        },
+        {
+          "set": 2,
+          "weight": "10"
+        },
+        {
+          "set": 3,
+          "weight": "10"
+        }
+      ]
+    },
+    {
+      "name": "Dumbbell front raises",
+      "sets": [
+        {
+          "set": 1,
+          "weight": "7.5"
+        },
+        {
+          "set": 2,
+          "weight": "7.5"
+        },
+        {
+          "set": 3,
+          "weight": "7.5"
+        }
+      ]
+    },
+    {
+      "name": "Banded face pulls",
+      "sets": [
+        {
+          "set": 1,
+          "weight": "22.5"
+        },
+        {
+          "set": 2,
+          "weight": "22.5"
+        },
+        {
+          "set": 3,
+          "weight": "22.5"
+        }
+      ]
+    },
+    {
+      "name": "Single arm low cable fly crossover",
+      "sets": [
+        {
+          "set": 1,
+          "weight": ""
+        },
+        {
+          "set": 2,
+          "weight": ""
+        },
+        {
+          "set": 3,
+          "weight": ""
+        }
+      ]
+    }
+  ]
+}
