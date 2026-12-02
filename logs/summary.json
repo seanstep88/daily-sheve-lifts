@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T23:05:12.012Z",
-  "totalSessions": 13,
+  "lastUpdated": "2026-12-02T00:21:50.085Z",
+  "totalSessions": 14,
   "personalRecords": {
     "Dumbbell bicep curls": {
       "date": "2026-10-05",
@@ -141,6 +141,18 @@
     "Kettlebell Around the World": {
       "date": "2026-11-23",
       "weight": 10
+    },
+    "Dumbbell fly": {
+      "date": "2026-12-01",
+      "weight": 10
+    },
+    "Banded face pulls": {
+      "date": "2026-12-01",
+      "weight": 22.5
+    },
+    "Single arm low cable fly crossover": {
+      "date": "2026-12-01",
+      "weight": 0
     }
   },
   "trends": {
@@ -185,12 +197,12 @@
       "trend": "➡️ same"
     },
     "Dumbbell front raises": {
-      "lastDate": "2026-10-13",
-      "prevDate": "2026-09-09",
+      "lastDate": "2026-12-01",
+      "prevDate": "2026-10-13",
       "lastMax": 7.5,
-      "prevMax": 8,
-      "change": -0.5,
-      "trend": "📉 down"
+      "prevMax": 7.5,
+      "change": 0,
+      "trend": "➡️ same"
     },
     "Dumbbell skull crushers": {
       "lastDate": "2026-11-23",
@@ -223,10 +235,115 @@
       "prevMax": 15,
       "change": 0,
       "trend": "➡️ same"
+    },
+    "Dumbbell bench press": {
+      "lastDate": "2026-12-01",
+      "prevDate": "2026-11-23",
+      "lastMax": 20,
+      "prevMax": 20,
+      "change": 0,
+      "trend": "➡️ same"
     }
   },
-  "weeklyVolume": {},
+  "weeklyVolume": {
+    "Dumbbell bench press": 60,
+    "Dumbbell fly": 30,
+    "Dumbbell front raises": 22.5,
+    "Banded face pulls": 67.5,
+    "Single arm low cable fly crossover": 0
+  },
   "recentSessions": [
+    {
+      "date": "2026-12-01",
+      "title": "choulders!",
+      "exercises": [
+        {
+          "name": "Dumbbell bench press",
+          "sets": [
+            {
+              "set": 1,
+              "weight": "20"
+            },
+            {
+              "set": 2,
+              "weight": "20"
+            },
+            {
+              "set": 3,
+              "weight": "20"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell fly",
+          "sets": [
+            {
+              "set": 1,
+              "weight": "10"
+            },
+            {
+              "set": 2,
+              "weight": "10"
+            },
+            {
+              "set": 3,
+              "weight": "10"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell front raises",
+          "sets": [
+            {
+              "set": 1,
+              "weight": "7.5"
+            },
+            {
+              "set": 2,
+              "weight": "7.5"
+            },
+            {
+              "set": 3,
+              "weight": "7.5"
+            }
+          ]
+        },
+        {
+          "name": "Banded face pulls",
+          "sets": [
+            {
+              "set": 1,
+              "weight": "22.5"
+            },
+            {
+              "set": 2,
+              "weight": "22.5"
+            },
+            {
+              "set": 3,
+              "weight": "22.5"
+            }
+          ]
+        },
+        {
+          "name": "Single arm low cable fly crossover",
+          "sets": [
+            {
+              "set": 1,
+              "weight": ""
+            },
+            {
+              "set": 2,
+              "weight": ""
+            },
+            {
+              "set": 3,
+              "weight": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-23",
       "title": "Bench and Bell(a)",
@@ -569,97 +686,6 @@
             {
               "set": 3,
               "weight": "7.5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-10-05",
-      "title": "Back & Bis",
-      "exercises": [
-        {
-          "name": "Lat pulldown",
-          "sets": [
-            {
-              "set": 1,
-              "weight": "40"
-            },
-            {
-              "set": 2,
-              "weight": "40"
-            },
-            {
-              "set": 3,
-              "weight": "40"
-            }
-          ]
-        },
-        {
-          "name": "Straight arm lat pulldown",
-          "sets": [
-            {
-              "set": 1,
-              "weight": "25"
-            },
-            {
-              "set": 2,
-              "weight": "40"
-            },
-            {
-              "set": 3,
-              "weight": "40"
-            }
-          ]
-        },
-        {
-          "name": "Dumbbell bicep curls",
-          "sets": [
-            {
-              "set": 1,
-              "weight": "15"
-            },
-            {
-              "set": 2,
-              "weight": "15"
-            },
-            {
-              "set": 3,
-              "weight": "15"
-            }
-          ]
-        },
-        {
-          "name": "Hammer Curls",
-          "sets": [
-            {
-              "set": 1,
-              "weight": "12.5"
-            },
-            {
-              "set": 2,
-              "weight": "12.5"
-            },
-            {
-              "set": 3,
-              "weight": "12.5"
-            }
-          ]
-        },
-        {
-          "name": "Plank Hold",
-          "sets": [
-            {
-              "set": 1,
-              "weight": "1:00"
-            },
-            {
-              "set": 2,
-              "weight": "1:00"
-            },
-            {
-              "set": 3,
-              "weight": "1:00"
             }
           ]
         }
