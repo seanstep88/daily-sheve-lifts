@@ -1,56 +1,58 @@
 {
-  "date": "December 1, 2026",
-  "isoDate": "2026-12-01",
-  "title": "choulders!",
+  "date": "Pushupcember 7, 2026",
+  "isoDate": "2026-12-07",
+  "title": "ARMS!",
   "totalSets": "3 Rounds",
-  "notes": "HI happy tuesday have fun lifting!",
+  "notes": "pump day have fun! try another pushup or 2",
   "exercises": [
     {
-      "name": "Dumbbell bench press",
-      "muscleGroup": "Chest",
-      "target": "8 Reps",
-      "restSeconds": 90,
-      "instructions": "just found out ohios been taxing me too so now they are refunding me WOOO",
-      "description": "1. Set the safeties in the rack just below chest height and lie back on the bench with your eyes under the bar.\n2. Plant your feet flat on the floor and bring your shoulders back and down into the bench.\n3. Grip the bar slightly wider than shoulder-width and unrack it over your chest.\n4. Take a breath and lower the bar under control to your mid chest, elbows at about 45 degrees.\n5. Press the bar back up until your arms are extended. Exhale as you press.\n6. Re-rack the bar when you're done.",
-      "mediaUrl": "assets/videos/dumbbell-bench-press.mp4"
+      "name": "Dumbbell Shoulder Press",
+      "muscleGroup": "Shoulders",
+      "target": "60 Seconds each side",
+      "restSeconds": 45,
+      "unit": "time",
+      "mediaUrl": "assets/videos/shoulder-press-dumbbell.mp4",
+      "instructions": "Stack your feet or stagger them for more stability. Keep your hips lifted, don't let them sag toward the floor. Squeeze your core and glutes the whole time.",
+      "description": "1. Lie on your side with your legs straight and stacked on top of each other.\n2. Prop yourself up on your forearm, elbow directly under your shoulder.\n3. Engage your core and lift your hips off the floor until your body forms a straight line from head to feet.\n4. Keep your top hand on your hip or extend it toward the ceiling.\n5. Hold the position, breathing steadily. Don't let your hips drop or rotate.\n6. After your time is up, switch sides and repeat."
     },
     {
-      "name": "Dumbbell fly",
-      "muscleGroup": "Chest",
-      "target": "10-12 Reps",
+      "name": "Tricep Kickback",
+      "muscleGroup": "Triceps",
+      "target": "8 Reps each arm",
       "restSeconds": 60,
       "dumbbell": true,
-      "instructions": "if u dont feel it try and go really slow and keep the dumbbells as far away from ur body as possible.",
-      "description": "1. Lie on a flat bench with a dumbbell in each hand and your feet flat on the floor.\n2. Press the dumbbells up over your chest with your palms facing each other and a slight bend in your elbows.\n3. Bring your shoulders back and down into the bench and engage your core.\n4. Take a breath and slowly open your arms out to the sides in a wide arc until you feel a stretch across your chest.\n5. Squeeze your chest to bring the dumbbells back together over your chest. Exhale as you lift.\n6. Keep the bend in your elbows the same throughout.",
-      "mediaUrl": "assets/videos/dumbbell-fly.mp4"
+      "mediaUrl": "assets/videos/Tricep-kickback.mp4",
+      "instructions": "Try to go as high as possible and hold it there to get the best stretch",
+      "description": "1. Grab a dumbbell and sit on a flat gym bench or chair.\n2. Lift the weight overhead and straighten your arm.\n3. Bring your shoulders back, engage your midsection, and inhale.\n4. Lower the dumbbell behind your head while keeping your elbow steady.\n5. Bend your arm until you feel a stretch in your tricep, and extend your elbow as you exhale.\n6. Once finished, grab the weight with your other hand, and do the same number of reps."
     },
     {
-      "name": "Dumbbell front raises",
-      "muscleGroup": "Shoulders",
-      "target": "12-15 Reps",
+      "name": "Triceps Rope Pushdown",
+      "muscleGroup": "Triceps",
+      "target": "10 Reps",
+      "restSeconds": 60,
+      "mediaUrl": "assets/videos/triceps-rope-pushdown.mp4",
+      "instructions": "keep the back straight, try to rotate ur thumbs inward to point at the ground at the end of the pushdown and pause there for a sec",
+      "description": "1. Set the cable pulley to the highest position and attach a straight bar or EZ bar.\n2. Grip the bar with an underhand (palms-up) grip, hands about shoulder-width apart.\n3. Bring your elbows to your sides and take a small step back.\n4. Stand tall with your chest up and core engaged.\n5. Take a breath and push the bar down until your arms are fully extended, squeezing your triceps hard at the bottom. Breathe out.\n6. Slowly allow the bar to rise back up, stopping when your wrists are at roughly elbow height. Breathe in.\n7. Keep your elbows locked in place throughout — only your forearms move."
+    },
+    {
+      "name": "Hammer Curls",
+      "muscleGroup": "Biceps",
+      "target": "8-10 Reps each arm",
       "restSeconds": 60,
       "dumbbell": true,
-      "instructions": "this makes strooooong shoulders",
-      "description": "1. Grab a pair of dumbbells and stand tall.\n2. Position the dumbbells in front of your thighs with your palms facing back.\n3. Bring your shoulders back and inhale.\n4. Raise both dumbbells until they are at shoulder level. Exhale at the top.\n5. Lower the dumbbells to your upper thighs as you breathe in.",
-      "mediaUrl": "assets/videos/dumbbell-front-raise.mp4"
+      "mediaUrl": "assets/videos/hammer-curl.mp4",
+      "instructions": "try to get some heavier weights than usual",
+      "description": "1. Grab a pair of dumbbells and stand tall with your feet shoulder-width apart.\n2. Let your arms hang at your sides with your palms facing your thighs — neutral (hammer) grip.\n3. Bring your shoulders back and engage your core.\n4. Take a breath and curl both dumbbells up simultaneously, keeping your palms facing each other throughout.\n5. Curl until your wrists are at shoulder height and your biceps are fully contracted. Exhale at the top.\n6. Slowly lower the dumbbells back to the starting position as you breathe in.\n7. Don't swing your torso — keep it strict."
     },
     {
-      "name": "Banded face pulls",
-      "muscleGroup": "Shoulders",
-      "target": "15 Reps",
+      "name": "Drag Curl",
+      "muscleGroup": "Biceps",
+      "target": "8-10 Reps",
       "restSeconds": 60,
-      "instructions": "elbows out to the sides and pull allll the way to ur face",
-      "description": "1. Anchor a resistance band to the rack at about head height and hold an end in each hand.\n2. Step back until the band is tight, with your arms extended and your palms facing each other.\n3. Bring your shoulders back and down and engage your core.\n4. Take a breath and pull the band toward your face, splitting your hands apart and driving your elbows out and back. Exhale as you pull.\n5. Squeeze your rear delts and upper back briefly at the end.\n6. Slowly return to the start, keeping tension on the band.",
-      "mediaUrl": "assets/videos/face-pull.mp4"
-    },
-    {
-      "name": "Single arm low cable fly crossover",
-      "muscleGroup": "Chest",
-      "target": "12 Reps each side",
-      "restSeconds": 60,
-      "instructions": "just do one arm at a time here unless u find double cables",
-      "description": "1. Set a cable pulley to the lowest position and attach a single handle.\n2. Grab the handle with one hand and step forward and slightly away from the stack with a staggered stance.\n3. Keep a slight bend in your elbow and bring your shoulders back and down.\n4. Take a breath and sweep your hand up and across your body to about chin or chest height. Exhale as you lift.\n5. Squeeze your chest briefly at the top.\n6. Slowly lower back to the start with control, then repeat on the other side.",
-      "mediaUrl": "assets/videos/low-cable-fly-crossover.mp4"
+      "dumbbell": true,
+      "mediaUrl": "assets/videos/drag-curl.mp4",
+      "instructions": "if you dont have one of those drag curl bars, then u can just do dumbbells.",
+      "description": "1. Hold a single dumbbell vertically with both hands, cupping the top weight plate with your palms facing up — like a waiter carrying a tray.\n2. Stand tall, feet shoulder-width apart, elbows tucked in close to your torso.\n3. Bring your shoulders back and engage your core.\n4. Take a breath and curl the dumbbell up toward your chin, keeping the dumbbell vertical and your elbows stationary. Exhale at the top.\n5. Squeeze your biceps hard at the top, holding for a brief moment.\n6. Slowly lower the dumbbell back down, stopping just before your arms fully extend to keep tension on the biceps. Breathe in.\n7. Repeat for all reps."
     }
   ]
 }
