@@ -1,0 +1,91 @@
+{
+  "title": "ARMS!",
+  "date": "2026-12-07",
+  "exercises": [
+    {
+      "name": "Dumbbell Shoulder Press",
+      "sets": [
+        {
+          "set": 1,
+          "weight": ""
+        },
+        {
+          "set": 2,
+          "weight": ""
+        },
+        {
+          "set": 3,
+          "weight": ""
+        }
+      ]
+    },
+    {
+      "name": "Tricep Kickback",
+      "sets": [
+        {
+          "set": 1,
+          "weight": "10"
+        },
+        {
+          "set": 2,
+          "weight": "10"
+        },
+        {
+          "set": 3,
+          "weight": "10"
+        }
+      ]
+    },
+    {
+      "name": "Triceps Rope Pushdown",
+      "sets": [
+        {
+          "set": 1,
+          "weight": "17.5"
+        },
+        {
+          "set": 2,
+          "weight": "17.5"
+        },
+        {
+          "set": 3,
+          "weight": "17.5"
+        }
+      ]
+    },
+    {
+      "name": "Hammer Curls",
+      "sets": [
+        {
+          "set": 1,
+          "weight": "12"
+        },
+        {
+          "set": 2,
+          "weight": "12"
+        },
+        {
+          "set": 3,
+          "weight": "12"
+        }
+      ]
+    },
+    {
+      "name": "Drag Curl",
+      "sets": [
+        {
+          "set": 1,
+          "weight": "30"
+        },
+        {
+          "set": 2,
+          "weight": "30"
+        },
+        {
+          "set": 3,
+          "weight": "30"
+        }
+      ]
+    }
+  ]
+}
