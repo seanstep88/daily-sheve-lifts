@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T00:21:50.085Z",
-  "totalSessions": 14,
+  "lastUpdated": "2026-12-09T01:57:01.511Z",
+  "totalSessions": 15,
   "personalRecords": {
     "Dumbbell bicep curls": {
       "date": "2026-10-05",
@@ -153,6 +153,22 @@
     "Single arm low cable fly crossover": {
       "date": "2026-12-01",
       "weight": 0
+    },
+    "Dumbbell Shoulder Press": {
+      "date": "2026-12-07",
+      "weight": 0
+    },
+    "Tricep Kickback": {
+      "date": "2026-12-07",
+      "weight": 10
+    },
+    "Triceps Rope Pushdown": {
+      "date": "2026-12-07",
+      "weight": 17.5
+    },
+    "Drag Curl": {
+      "date": "2026-12-07",
+      "weight": 30
     }
   },
   "trends": {
@@ -221,12 +237,12 @@
       "trend": "➡️ same"
     },
     "Hammer Curls": {
-      "lastDate": "2026-10-05",
-      "prevDate": "2026-10-02",
-      "lastMax": 12.5,
+      "lastDate": "2026-12-07",
+      "prevDate": "2026-10-05",
+      "lastMax": 12,
       "prevMax": 12.5,
-      "change": 0,
-      "trend": "➡️ same"
+      "change": -0.5,
+      "trend": "📉 down"
     },
     "Dumbbell shoulder press": {
       "lastDate": "2026-11-10",
@@ -246,13 +262,104 @@
     }
   },
   "weeklyVolume": {
-    "Dumbbell bench press": 60,
-    "Dumbbell fly": 30,
-    "Dumbbell front raises": 22.5,
-    "Banded face pulls": 67.5,
-    "Single arm low cable fly crossover": 0
+    "Dumbbell Shoulder Press": 0,
+    "Tricep Kickback": 30,
+    "Triceps Rope Pushdown": 52.5,
+    "Hammer Curls": 36,
+    "Drag Curl": 90
   },
   "recentSessions": [
+    {
+      "date": "2026-12-07",
+      "title": "ARMS!",
+      "exercises": [
+        {
+          "name": "Dumbbell Shoulder Press",
+          "sets": [
+            {
+              "set": 1,
+              "weight": ""
+            },
+            {
+              "set": 2,
+              "weight": ""
+            },
+            {
+              "set": 3,
+              "weight": ""
+            }
+          ]
+        },
+        {
+          "name": "Tricep Kickback",
+          "sets": [
+            {
+              "set": 1,
+              "weight": "10"
+            },
+            {
+              "set": 2,
+              "weight": "10"
+            },
+            {
+              "set": 3,
+              "weight": "10"
+            }
+          ]
+        },
+        {
+          "name": "Triceps Rope Pushdown",
+          "sets": [
+            {
+              "set": 1,
+              "weight": "17.5"
+            },
+            {
+              "set": 2,
+              "weight": "17.5"
+            },
+            {
+              "set": 3,
+              "weight": "17.5"
+            }
+          ]
+        },
+        {
+          "name": "Hammer Curls",
+          "sets": [
+            {
+              "set": 1,
+              "weight": "12"
+            },
+            {
+              "set": 2,
+              "weight": "12"
+            },
+            {
+              "set": 3,
+              "weight": "12"
+            }
+          ]
+        },
+        {
+          "name": "Drag Curl",
+          "sets": [
+            {
+              "set": 1,
+              "weight": "30"
+            },
+            {
+              "set": 2,
+              "weight": "30"
+            },
+            {
+              "set": 3,
+              "weight": "30"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "title": "choulders!",
@@ -612,80 +719,6 @@
             {
               "set": 3,
               "weight": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-10-13",
-      "title": "Triceps and Shoulders",
-      "exercises": [
-        {
-          "name": "Incline dumbbell bench press",
-          "sets": [
-            {
-              "set": 1,
-              "weight": "17.5"
-            },
-            {
-              "set": 2,
-              "weight": "17.5"
-            },
-            {
-              "set": 3,
-              "weight": "17.5"
-            }
-          ]
-        },
-        {
-          "name": "Dumbbell lateral raises",
-          "sets": [
-            {
-              "set": 1,
-              "weight": ""
-            },
-            {
-              "set": 2,
-              "weight": ""
-            },
-            {
-              "set": 3,
-              "weight": ""
-            }
-          ]
-        },
-        {
-          "name": "Dumbbell Tricep Extension",
-          "sets": [
-            {
-              "set": 1,
-              "weight": "8"
-            },
-            {
-              "set": 2,
-              "weight": "8"
-            },
-            {
-              "set": 3,
-              "weight": "8"
-            }
-          ]
-        },
-        {
-          "name": "Dumbbell front raises",
-          "sets": [
-            {
-              "set": 1,
-              "weight": "7.5"
-            },
-            {
-              "set": 2,
-              "weight": "7.5"
-            },
-            {
-              "set": 3,
-              "weight": "7.5"
             }
           ]
         }
